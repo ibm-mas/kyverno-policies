@@ -38,7 +38,7 @@ Compliance Matrix
 -------------------------------------------------------------------------------
 The table below attempts to summarize the current position in Maximo Application Suite 9.2:
 
-| Kyverno Policy                          | Cor | IoT | Man | Mon | Pre | Ins | Fac | Opt |
+| Kyverno Policy                          | Cor | IoT | Man ¹ | Mon | Pre | Ins | Fac | Opt |
 |-----------------------------------------| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | ibm-disallow-master-infra-tolerations   | ✅ | ✅  | ✅  | ✅ | ✅ | ✅ | ✅  | ✅  |
 | ibm-disallow-node-selection             | ✅ | ✅  | ✅  | ✅ | ✅ | ✅ | ✅  | ✅  |
@@ -63,7 +63,7 @@ The table below attempts to summarize the current position in Maximo Application
 
 **Notes:**
 - Core support for `ibm-require-ro-rootfs` is gated behind `settings.readOnlyRootFilesystem`
-- Manage support for `ibm-require-ro-rootfs` is gated behind `settings.readOnlyRootFilesystem`, full compliance is limited to Manage Foundation only currently
+- ¹ Manage compliance depends on the Manage version and component. The **Man** column shows the position for MAS 9.2 as a whole, where `base` is only partially compliant. Compliance covers foundation only from **9.1.7** (and in 9.2.0 to 9.2.2), foundation, `base`, `health`, `strategize`, and `collaborate` from **9.2.3**, and all components from **9.3 Nov FC**. `ibm-require-ro-rootfs` is gated behind `settings.readOnlyRootFilesystem`. See [Manage Kyverno policy compliance](manage/README.md) for per-version detail, and [limitations](manage/README.md#limitations) for custom archive customizations and accelerators, which are not covered.
 - Visual Inspection policy compliance is limited to specific configurations of the application only, contact IBM Support for more information
 
 
